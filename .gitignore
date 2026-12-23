@@ -1,0 +1,15 @@
+# Build output
+/build/
+*.o
+*.su
+*.map
+*.elf
+*.hex
+*.bin
+*.list
+compile_commands.json
+# Editors
+.vscode/*
+!.vscode/launch.json
+.idea/
+.cache/
